@@ -30,3 +30,11 @@ html{scroll-padding-top:105px}.hero{padding-top:145px;padding-bottom:85px;gap:58
   .motivo-hero { grid-template-columns: minmax(0, 1fr); }
   .motivo-hero .motivo-logo { margin-top: 24px; }
 }
+
+/* New project cards use the existing responsive portfolio layout. */
+#m3-touring-days .portfolio-meta, #server-monitor .portfolio-meta{font-size:.875rem;letter-spacing:0}
+#m3-touring-days .portfolio-meta small, #server-monitor .portfolio-meta small{font-size:.8125rem}
+#m3-touring-days .product-copy>p, #server-monitor .product-copy>p{font-size:1rem}
+#m3-touring-days .pills span, #server-monitor .pills span{font-size:.875rem}
+#m3-touring-days .product-links a, #server-monitor .product-links a{font-size:.875rem}
+#m3-touring-days .motivo-logo, #server-monitor .motivo-logo{max-width:320px}
