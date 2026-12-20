@@ -27,10 +27,10 @@ Object.assign(en, {
  "motivo_text": "Find photo spots, save favourites and plan your trip. Motivo combines a map and country/category filters with viewpoint, access and image-credit information. App builds and the editorial catalogue are maintained separately.",
  "future_text": "Trailer Navi is another idea: navigation for driving with a trailer. Currently a concept, with no confirmed app build or release date."
 });
+Object.assign(en,{"hero_text": "For your next drive, a great photo spot and shared experiences. I build apps that accompany you on the road and connect people.", "portfolio_mca_text": "One private car crew in one place: stay connected in chat, coordinate meetings and collect shared memories. Profiles, a garage and optional sharing of selected profile and vehicle photos with approved members.", "about_text": "I am Nicolas Wegerer from Senden, Germany. At NW Visuals I bring my ideas together with design and software development. From an idea to a drive with your crew, I build useful tools for everyday life."});
 const de={};
 document.querySelectorAll('[data-i18n]').forEach(el=>de[el.dataset.i18n]=el.textContent);
 document.querySelectorAll('[data-i18n-html]').forEach(el=>de[el.dataset.i18nHtml]=el.innerHTML);
 function setLanguage(lang){const dict=lang==='en'?en:de;document.documentElement.lang=lang;document.querySelectorAll('[data-i18n]').forEach(el=>{const value=dict[el.dataset.i18n];if(value)el.textContent=value;});document.querySelectorAll('[data-i18n-html]').forEach(el=>{const value=dict[el.dataset.i18nHtml];if(value)el.innerHTML=value;});document.querySelectorAll('.lang button').forEach(b=>{b.classList.toggle('active',b.dataset.lang===lang);b.setAttribute('aria-pressed',String(b.dataset.lang===lang));});}
 document.querySelectorAll('.lang button').forEach(button=>button.addEventListener('click',()=>setLanguage(button.dataset.lang)));
 setLanguage('de');
-

@@ -1,0 +1,31 @@
+/* NW Visuals · focused app portfolio · December 2026 */
+.hero{padding-top:clamp(7rem,12vw,11rem);padding-bottom:5rem;gap:4rem}
+.hero h1{font-size:clamp(3.2rem,6.6vw,6.5rem);letter-spacing:-.055em;line-height:1.04}
+.hero .lead{max-width:37rem;line-height:1.75;color:#b9c3d4}
+.hero-originals{min-height:34rem;isolation:isolate}
+.hero-wide{top:12%;width:88%;box-shadow:0 2rem 5rem #0008}
+.hero-phone{width:37%;max-height:28rem;right:0;top:24%;box-shadow:0 1.8rem 5rem #000a}
+.hero-phone img{object-fit:contain;object-position:top;height:auto!important;max-height:24rem;background:#0d1421}
+.portfolio-card{border:1px solid #ffffff14;border-radius:2rem;overflow:hidden;margin-bottom:2rem;box-shadow:0 1.2rem 4rem #0002;scroll-margin-top:7rem;align-items:center}
+.product-copy{padding:clamp(1.5rem,4vw,3.8rem)}
+.portfolio-card .app-brand img{width:4.25rem;height:4.25rem;border-radius:1rem;object-fit:cover;box-shadow:0 .6rem 1.5rem #0004}
+.portfolio-card h2{font-size:clamp(2rem,3.5vw,3.35rem);letter-spacing:-.045em;line-height:1.12}
+.portfolio-card .product-copy>p{font-size:1.05rem;line-height:1.75;color:#bfc8d7}
+.portfolio-card .portfolio-meta{gap:.65rem;flex-wrap:wrap;font-size:.875rem}
+.portfolio-stage{padding:2rem;min-width:0;background:radial-gradient(ellipse at 60% 35%,#314a7625,transparent 70%)}
+.screenshot-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:center}
+.screenshot-pair .screen-frame{width:100%;margin:0;transform:none;max-width:17rem;border-radius:1.3rem}
+.screenshot-pair .screen-frame:nth-child(2){margin-top:3rem}
+.screenshot-pair img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+.screen-frame figcaption{padding:1rem;line-height:1.5}
+.screen-frame figcaption span{font-size:.875rem;color:#bac4d6}
+.portfolio-card .motivo-logo{max-width:19rem;width:75%;height:auto;border-radius:3rem;filter:drop-shadow(0 1.5rem 2rem #0005)}
+#mca .portfolio-stage .screen-frame{max-width:100%;width:100%}
+.product-links{row-gap:.7rem;flex-wrap:wrap;font-size:.9rem}
+.project-galleries{grid-template-columns:repeat(4,minmax(0,1fr))}
+.project-galleries>a{min-height:8rem;border-radius:1.25rem;background:#101722;padding:1.5rem}
+.project-galleries strong{font-size:1.1rem}
+.portfolio-card .project-note{font-size:.875rem!important}
+@media(max-width:900px){.hero{gap:2rem}.hero-originals{min-height:29rem}.portfolio-card{grid-template-columns:1fr}.portfolio-stage{padding:1.5rem}.screenshot-pair{max-width:38rem;margin:auto}.project-galleries{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.hero{padding-top:7rem;padding-bottom:2rem}.hero-originals{min-height:24rem}.hero-phone{width:38%;max-height:20rem}.hero-wide{width:87%;top:12%}.portfolio-card{border-radius:1.4rem}.product-copy{padding:1.5rem}.portfolio-stage{padding:1rem}.screenshot-pair{gap:.65rem}.screen-frame figcaption{padding:.75rem}.screen-frame figcaption strong{font-size:.9rem}.screen-frame figcaption span{font-size:.8rem}.project-galleries{grid-template-columns:1fr}.portfolio-meta small{font-size:.875rem}.hero .actions{align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
