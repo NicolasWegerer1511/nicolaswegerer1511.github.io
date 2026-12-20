@@ -21,6 +21,10 @@
   document.addEventListener('keydown', event => { if (event.key === 'Escape' && links?.classList.contains('open')) closeMenu(true); });
   mobile.addEventListener('change', () => closeMenu());
   closeMenu();
+  document.querySelectorAll('.app-dock a').forEach(link => link.addEventListener('click', () => {
+    const card = document.getElementById(link.hash.slice(1));
+    if (card?.hidden) document.querySelector('[data-filter="all"]')?.click();
+  }));
   const translated = [...document.querySelectorAll('[data-en]')].map(node => ({node,de:node.innerHTML,en:node.dataset.en}));
   function language(lang) {
     document.documentElement.lang = lang;

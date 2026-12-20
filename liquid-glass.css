@@ -11,3 +11,5 @@
 @media(max-width:540px){.hero-scene figcaption span,.glass-shot figcaption span{font-size:.75rem}.feature-chips span{font-size:.8rem}.app-copy>.eyebrow{font-size:.75rem}}
 
 .photo-credits{grid-column:1/-1;margin:0 3rem 2rem;border-top:1px solid #fff2;padding-top:1rem;color:#9eb7c8;font-size:.8rem;line-height:1.9}.photo-credits summary{cursor:pointer;color:#c1d9e8}.photo-credits p{margin-block:.75rem!important}.photo-credits a{color:#c4e6df!important;text-decoration:underline!important;text-underline-offset:3px}.glass-detail .photo-credits{margin:0 auto 3rem!important}.glass-gallery .glass-shot{max-width:290px}@media(max-width:540px){.photo-credits{margin:0 1.5rem 1.5rem}}
+
+.glass-shot{margin:0}.hero-m3{right:1%}.glass-detail .app-brand img{width:72px;height:72px;border-radius:1.2rem}.glass-detail .app-brand strong{font-size:1.6rem}.glass-detail .glass-gallery{flex-wrap:wrap}.glass-detail .glass-gallery .glass-shot{flex:0 1 290px}
