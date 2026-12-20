@@ -29,3 +29,4 @@
 @media(max-width:900px){.hero{gap:2rem}.hero-originals{min-height:29rem}.portfolio-card{grid-template-columns:1fr}.portfolio-stage{padding:1.5rem}.screenshot-pair{max-width:38rem;margin:auto}.project-galleries{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.hero{padding-top:7rem;padding-bottom:2rem}.hero-originals{min-height:24rem}.hero-phone{width:38%;max-height:20rem}.hero-wide{width:87%;top:12%}.portfolio-card{border-radius:1.4rem}.product-copy{padding:1.5rem}.portfolio-stage{padding:1rem}.screenshot-pair{gap:.65rem}.screen-frame figcaption{padding:.75rem}.screen-frame figcaption strong{font-size:.9rem}.screen-frame figcaption span{font-size:.8rem}.project-galleries{grid-template-columns:1fr}.portfolio-meta small{font-size:.875rem}.hero .actions{align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.strip>div:after{content:'SERPENTIVO ✦ MOTIVO ✦ MCA ✦ M3 TOURING DAYS'}
