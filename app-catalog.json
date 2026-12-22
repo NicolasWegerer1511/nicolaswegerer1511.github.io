@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "updated": "2026-12-22",
+  "apps": [
+    {
+      "id": "serpentivo",
+      "name": "Serpentivo",
+      "build": 174,
+      "status": "Einreichung in Vorbereitung",
+      "news": "Widgets und acht farbige CarPlay-Ziele.",
+      "screenshots": [
+        {
+          "path": "/projects/serpentivo/screenshots/paesse-20261221.webp",
+          "label": "Pässe · Originalaufnahme 21.12.2026"
+        },
+        {
+          "path": "/projects/serpentivo/screenshots/planer-20261221.webp",
+          "label": "Planer · Originalaufnahme 21.12.2026"
+        },
+        {
+          "path": "/projects/serpentivo/media/carplay-build174.webp",
+          "label": "CarPlay · Layoutvorschau Build 174"
+        }
+      ],
+      "url": "/projects/serpentivo/index.html",
+      "privacy": "/projects/serpentivo/privacy.html"
+    },
+    {
+      "id": "trackivo",
+      "name": "Trackivo",
+      "build": 20,
+      "status": "Experimenteller Projektstand",
+      "news": "GPS Race Beta mit getrenntem lokalem Archiv; keine unabhängige Feldvalidierung.",
+      "screenshots": [
+        {
+          "path": "/projects/trackivo/media/app-build5.webp",
+          "label": "App-Layout · Vorschau Build 5"
+        },
+        {
+          "path": "/projects/trackivo/media/atlas-build5.webp",
+          "label": "Streckenatlas · Vorschau Build 5"
+        }
+      ],
+      "url": "/projects/trackivo/index.html",
+      "privacy": "/projects/trackivo/privacy.html"
+    },
+    {
+      "id": "motivo",
+      "name": "Motivo",
+      "build": 25,
+      "status": "Katalog 31 dokumentiert",
+      "news": "Fotospots und Fototipps; öffentlicher Katalogstand nicht erneut bestätigt.",
+      "screenshots": [
+        {
+          "path": "/projects/motivo/screenshots/start-20261119.webp",
+          "label": "Start · Originalaufnahme 19.11.2026"
+        },
+        {
+          "path": "/projects/motivo/screenshots/fotospot-20261119.webp",
+          "label": "Fotospot · Originalaufnahme 19.11.2026"
+        }
+      ],
+      "url": "/projects/motivo/index.html",
+      "privacy": "/projects/motivo/privacy.html"
+    },
+    {
+      "id": "mca",
+      "name": "MCA",
+      "build": 39,
+      "status": "Privater Zugang · IconFix",
+      "news": "Build 39 korrigiert die Icon-Build-Konfiguration.",
+      "screenshots": [
+        {
+          "path": "/projects/mca/screenshots/start-20261222.webp",
+          "label": "Start · Originalaufnahme 22.12.2026 · persönliche Details verdeckt"
+        },
+        {
+          "path": "/projects/mca/screenshots/treffen-20261222.webp",
+          "label": "Treffen · Originalaufnahme 22.12.2026 · Adresse verdeckt"
+        },
+        {
+          "path": "/projects/mca/screenshots/galerie-20261222.webp",
+          "label": "Galerie · Originalaufnahme 22.12.2026 · Testtermin"
+        }
+      ],
+      "url": "/projects/mca/index.html",
+      "privacy": "/projects/mca/privacy.html"
+    },
+    {
+      "id": "m3-touring-days",
+      "name": "M3 Touring Days",
+      "build": 17,
+      "status": "RC3 · privater Zugang",
+      "news": "Dokumentierter Kandidat für die Apple-Einreichung.",
+      "screenshots": [
+        {
+          "path": "/projects/m3-touring-days/screenshots/crew-chat-20261210.webp",
+          "label": "Chat · Originalaufnahme 10.12.2026"
+        },
+        {
+          "path": "/projects/m3-touring-days/screenshots/treffen-20261209.webp",
+          "label": "Treffen · Originalaufnahme 09.12.2026"
+        }
+      ],
+      "url": "/projects/m3-touring-days/index.html",
+      "privacy": "/projects/m3-touring-days/privacy.html"
+    }
+  ]
+}
