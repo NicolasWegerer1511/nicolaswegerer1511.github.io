@@ -1,0 +1,122 @@
+TRACKIVO – CIRCUIT MAP DATA (Build 5)
+2026-12-22
+
+CircuitGeometry.json is a separately licensed geographic database under
+Open Data Commons Open Database License (ODbL) v1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+https://www.openstreetmap.org/copyright
+
+Geometry: © OpenStreetMap contributors.
+Nordschleife centerline extract: © OpenTrackData v0.1.0, derived from
+© OpenStreetMap contributors (ODbL).
+https://github.com/chendo/opentrackdata/releases/tag/v0.1.0
+
+Data adapted for Trackivo: selection and assembly of connected raceway ways,
+orientation, longitude/latitude pairs, distance approximation, three equal-distance
+virtual sectors, and schematic 20 m reference gates. No elevation, imagery,
+original course artwork or homologation certificates are included.
+OSM way references are in the osmWayIDs field; original data is available
+via https://www.openstreetmap.org/way/{id}.
+The start reference is either based on a mapped node or a virtual reference,
+neither of which is an approved timing line. Sector/gate coordinates are
+provisional. No real timing is enabled by this database.
+
+The complete adapted geographic database is included without technical restrictions
+as CircuitGeometry.json in the source package; the app supports exporting the
+same file and this notice via the system share sheet. Any public redistribution
+must maintain ODbL attribution and offer an accessible unrestricted copy of
+this database, including when distributing through a store. The Trackivo
+application and code are separate works.
+
+OpenTrackData — Data License
+============================
+
+The DATA in this project — every track GeoJSON (data/tracks/, web/data/, and the
+packaged datasets attached to GitHub Releases), together with the derived
+centerlines, track-surface polygons, widths, elevation profiles and corner/sector
+annotations — is made available under the
+
+    Open Database License (ODbL) v1.0
+    https://opendatacommons.org/licenses/odbl/1-0/
+
+You are free to Share (copy, distribute and use), Create (produce works from) and
+Adapt (modify, transform and build upon) this database, as long as you:
+
+  * ATTRIBUTE — attribute OpenTrackData and its upstream sources (see ATTRIBUTION.md);
+  * SHARE-ALIKE — if you publicly use an adapted version of this database, or
+    derive a new database from it, you must also offer that adapted database
+    under ODbL; and
+  * KEEP OPEN — if you redistribute the database, or a works produced from it,
+    with technical measures that restrict access, you must also provide a version
+    without such measures.
+
+Why ODbL (not a permissive/CC license): the track layout geometry is derived from
+OpenStreetMap, which is © OpenStreetMap contributors and licensed under ODbL 1.0.
+ODbL is share-alike, so any published derivative database must remain ODbL. This
+license is inherited, not chosen — publishing this data under a non-share-alike
+license (e.g. CC-BY, MIT, public domain) would violate OSM's terms.
+
+Individual imagery/elevation sources used to *measure* or *drape* the data carry
+their own attribution requirements; producing factual measurements from imagery is
+not redistribution of that imagery. See ATTRIBUTION.md for the full source list and
+the per-region license verdicts in docs/SOURCE_REGISTRY.md.
+
+Full license text: https://opendatacommons.org/licenses/odbl/1-0/
+Human-readable summary: https://opendatacommons.org/licenses/odbl/summary/
+
+The software (pipeline + viewer) is licensed separately under MIT — see LICENSE.
+
+
+Original OpenTrackData attribution notice:
+
+# Attribution
+
+OpenTrackData combines several open data sources. If you use this dataset, you must
+credit **OpenTrackData** and the upstream sources below. The data is licensed under
+**ODbL 1.0** (see [`LICENSE-DATA`](LICENSE-DATA)); the code under **MIT** (see
+[`LICENSE`](LICENSE)).
+
+A short, sufficient credit line:
+
+> Track geometry © OpenTrackData, derived from © OpenStreetMap contributors (ODbL).
+> Elevation: AWS Terrain Tiles. See opentrackdata attribution for imagery sources.
+
+## Sources
+
+### Layout geometry — the dataset foundation
+- **© OpenStreetMap contributors**, licensed under **ODbL 1.0**.
+  <https://www.openstreetmap.org/copyright>
+  All track centerlines, surfaces and connectors are derived from OSM `highway=raceway`
+  ways, circuit/route relations, and (for public-road circuits) named public roads.
+  Because OSM is share-alike, this derived database is also ODbL.
+
+### Elevation
+- **AWS Terrain Tiles** (Terrarium-encoded), a fused open elevation product
+  (SRTM, USGS 3DEP, GMTED, and others). Open, attribution requested.
+  <https://registry.opendata.aws/terrain-tiles/>
+
+### Ortho imagery used to *measure* track width
+Imagery below is used to derive **factual width measurements** (and as display basemaps
+in the viewer), not redistributed as imagery. Per-region open sources:
+
+| Region | Source | License | Used for |
+|---|---|---|---|
+| USA | USGS **NAIP** / USGSImageryOnly | U.S. public domain | width + viewer basemap |
+| France | **IGN Géoplateforme** ORTHOPHOTOS | Etalab / Licence Ouverte | width + basemap |
+| Spain | **PNOA** (IGN España) | CC-BY 4.0 | width + basemap |
+| Austria | **basemap.at** Orthofoto | CC-BY 4.0 | width + basemap |
+| Japan | **GSI** seamlessphoto | GSI terms (attribution; per-dataset check) | width + basemap |
+| Australia (NSW) | **NSW Spatial Services** Imagery | CC-BY 4.0 ("DCS Spatial Services") | width + basemap |
+
+Some legacy width values were measured from **Esri World Imagery** (display-only under
+Esri's terms; the measurements are factual values, the imagery is not redistributed).
+These are being re-measured from the open per-region sources above — see the roadmap in
+the README. Per-track `license` / `attribution` / `source_url` fields record provenance.
+
+### Turns, sectors, start/finish
+Researched per circuit from official circuit sites, FIA/series diagrams and Wikipedia.
+Each annotation records its `sources` and a `confidence` value.
+
+## Full per-region license analysis
+See [`docs/SOURCE_REGISTRY.md`](docs/SOURCE_REGISTRY.md) for the verified source registry,
+resolution, and the redistribution verdict (✅ / ⚠️ / ❌) for every region.
