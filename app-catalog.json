@@ -28,9 +28,9 @@
     {
       "id": "trackivo",
       "name": "Trackivo",
-      "build": 20,
+      "build": 21,
       "status": "Experimenteller Projektstand",
-      "news": "GPS Race Beta mit getrenntem lokalem Archiv; keine unabhängige Feldvalidierung.",
+      "news": "Quellenvergleich für 14 Streckenlayouts und teilbare GPS-Beta-Berichte. Nordschleife und BTG bleiben für die GPS-Zeitmessung gesperrt.",
       "screenshots": [
         {
           "path": "/projects/trackivo/media/app-build5.webp",
