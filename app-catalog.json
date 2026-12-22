@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "apps": [
     {
       "id": "serpentivo",
@@ -28,9 +28,9 @@
     {
       "id": "trackivo",
       "name": "Trackivo",
-      "build": 21,
-      "status": "Experimenteller Projektstand",
-      "news": "Quellenvergleich für 14 Streckenlayouts und teilbare GPS-Beta-Berichte. Nordschleife und BTG bleiben für die GPS-Zeitmessung gesperrt.",
+      "build": 24,
+      "status": "Quellstand 24 · interner TestFlight-Build 23",
+      "news": "Build 24 ergänzt lokale Runden- und Sektorvergleiche, ein Widget für offene Checklistenpunkte und freiwillig teilbare Streckenberichte. Build 23 ist im internen TestFlight-Test.",
       "screenshots": [
         {
           "path": "/projects/trackivo/media/app-build5.webp",
@@ -66,9 +66,9 @@
     {
       "id": "mca",
       "name": "MCA",
-      "build": 39,
-      "status": "Privater Zugang · IconFix",
-      "news": "Build 39 korrigiert die Icon-Build-Konfiguration.",
+      "build": 41,
+      "status": "Quellstand 41 · privater Zugang",
+      "news": "Build 41 passt die Navigation an schmale und breite iPad-Fenster an. Fehlende Crew-Titelbilder lassen sich nach Bestätigung gemeinsam freigeben. Galeriebilder können erneut geladen werden.",
       "screenshots": [
         {
           "path": "/projects/mca/screenshots/start-20261222.webp",
