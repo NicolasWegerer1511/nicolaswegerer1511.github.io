@@ -28,9 +28,9 @@
     {
       "id": "trackivo",
       "name": "Trackivo",
-      "build": 31,
-      "status": "Build 31 getestet · interner TestFlight-Build 23",
-      "news": "Build 31 vergleicht gültige GPS-Beta-Runden desselben Fahrzeugs auf demselben Layout über mehrere Sessions. Saisonberichte lassen sich als PDF und Rundenlisten als CSV exportieren.",
+      "build": 34,
+      "status": "Quellstand 34 · Build 33 getestet · interner TestFlight-Build 23",
+      "news": "Im Engineering Studio lassen sich nach der Fahrt zwei gültige Runden derselben GPS-Beta-Session vergleichen. Der Zeitmarker verbindet Tempo und GPS-Genauigkeit mit der optional gespeicherten Positionsspur.",
       "screenshots": [
         {
           "path": "/projects/trackivo/media/app-build5.webp",
