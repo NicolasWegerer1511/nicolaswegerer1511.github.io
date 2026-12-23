@@ -28,9 +28,9 @@
     {
       "id": "trackivo",
       "name": "Trackivo",
-      "build": 24,
-      "status": "Quellstand 24 · interner TestFlight-Build 23",
-      "news": "Build 24 ergänzt lokale Runden- und Sektorvergleiche, ein Widget für offene Checklistenpunkte und freiwillig teilbare Streckenberichte. Build 23 ist im internen TestFlight-Test.",
+      "build": 31,
+      "status": "Build 31 getestet · interner TestFlight-Build 23",
+      "news": "Build 31 vergleicht gültige GPS-Beta-Runden desselben Fahrzeugs auf demselben Layout über mehrere Sessions. Saisonberichte lassen sich als PDF und Rundenlisten als CSV exportieren.",
       "screenshots": [
         {
           "path": "/projects/trackivo/media/app-build5.webp",
@@ -66,9 +66,9 @@
     {
       "id": "mca",
       "name": "MCA",
-      "build": 41,
-      "status": "Quellstand 41 · privater Zugang",
-      "news": "Build 41 passt die Navigation an schmale und breite iPad-Fenster an. Fehlende Crew-Titelbilder lassen sich nach Bestätigung gemeinsam freigeben. Galeriebilder können erneut geladen werden.",
+      "build": 42,
+      "status": "Bei Apple eingereicht · privater Zugang",
+      "news": "Build 42 wurde auf Duo und iPad getestet und bei Apple eingereicht. Die Entscheidung über die Freigabe steht aus.",
       "screenshots": [
         {
           "path": "/projects/mca/screenshots/start-20261222.webp",
