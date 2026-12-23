@@ -28,9 +28,9 @@
     {
       "id": "trackivo",
       "name": "Trackivo",
-      "build": 34,
-      "status": "Quellstand 34 · Build 33 getestet · interner TestFlight-Build 23",
-      "news": "Im Engineering Studio lassen sich nach der Fahrt zwei gültige Runden derselben GPS-Beta-Session vergleichen. Der Zeitmarker verbindet Tempo und GPS-Genauigkeit mit der optional gespeicherten Positionsspur.",
+      "build": 35,
+      "status": "Quellstand 35 · Build 33 getestet · interner TestFlight-Build 23",
+      "news": "Im Quellstand 35 kannst du nach der Fahrt einen Videoclip aus Dateien mit einer gespeicherten GPS-Beta-Runde manuell abgleichen. Trackivo rendert auf dem Gerät ein separates MP4 mit Rundenzeit, gemessenem Tempo und GPS-Genauigkeit.",
       "screenshots": [
         {
           "path": "/projects/trackivo/media/app-build5.webp",
