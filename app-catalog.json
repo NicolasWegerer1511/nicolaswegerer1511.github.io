@@ -28,9 +28,9 @@
     {
       "id": "trackivo",
       "name": "Trackivo",
-      "build": 37,
-      "status": "Quellstand 37 · Build 33 getestet · interner TestFlight-Build 23",
-      "news": "Im Quellstand 37 kannst du deine Garage, Trackdays und gespeicherten Runden als JSON-Datei sichern und auf ein anderes Gerät übertragen. Vor dem Import zeigt Trackivo neue, identische und widersprüchliche Einträge an.",
+      "build": 39,
+      "status": "Quellstand 39 · Build 33 getestet · interner TestFlight-Build 23",
+      "news": "Trackivo sieht für CarPlay sechs Einstiege vor, darunter den nächsten Trackday, offene Punkte und eine Checkliste, die auch ohne Termin lesbar ist. Mit einer Rundenkarte kannst du privat eine Zeit für dieselbe Strecke, dasselbe Layout und dieselbe Messart vergleichen.",
       "screenshots": [
         {
           "path": "/projects/trackivo/media/app-build5.webp",
