@@ -28,9 +28,9 @@
     {
       "id": "trackivo",
       "name": "Trackivo",
-      "build": 39,
-      "status": "Quellstand 39 · Build 33 getestet · interner TestFlight-Build 23",
-      "news": "Trackivo sieht für CarPlay sechs Einstiege vor, darunter den nächsten Trackday, offene Punkte und eine Checkliste, die auch ohne Termin lesbar ist. Mit einer Rundenkarte kannst du privat eine Zeit für dieselbe Strecke, dasselbe Layout und dieselbe Messart vergleichen.",
+      "build": 40,
+      "status": "Quellstand 40 · Build 33 getestet · interner TestFlight-Build 23",
+      "news": "Race Control zeigt im Quellstand 40 die letzte gespeicherte Runde, die Sessionbestzeit und vorhandene Sektorzeiten für das gewählte Layout. Das Dashboard ist auch als CarPlay-Startansicht vorgesehen. Der Gerätetest und Apples Freigabe für diese Motorsportansicht stehen aus.",
       "screenshots": [
         {
           "path": "/projects/trackivo/media/app-build5.webp",
