@@ -28,9 +28,9 @@
     {
       "id": "trackivo",
       "name": "Trackivo",
-      "build": 35,
-      "status": "Quellstand 35 · Build 33 getestet · interner TestFlight-Build 23",
-      "news": "Im Quellstand 35 kannst du nach der Fahrt einen Videoclip aus Dateien mit einer gespeicherten GPS-Beta-Runde manuell abgleichen. Trackivo rendert auf dem Gerät ein separates MP4 mit Rundenzeit, gemessenem Tempo und GPS-Genauigkeit.",
+      "build": 36,
+      "status": "Quellstand 36 · Build 33 getestet · interner TestFlight-Build 23",
+      "news": "Trackivo zeigt im Stand, wie häufig iOS GPS-Messpunkte liefert. Nach der Fahrt lassen sich Geschwindigkeiten einer Runde mit einer CSV-Referenz vergleichen. In CarPlay zeigt auch eine leere Terminliste den aktiven Filter.",
       "screenshots": [
         {
           "path": "/projects/trackivo/media/app-build5.webp",
