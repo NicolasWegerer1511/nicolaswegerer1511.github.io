@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "apps": [
     {
       "id": "serpentivo",
       "name": "Serpentivo",
-      "build": 174,
+      "build": 175,
       "status": "Einreichung in Vorbereitung",
-      "news": "Widgets und acht farbige CarPlay-Ziele.",
+      "news": "Vor der Zielführung zeigt die neue Startansicht ein Alpenpanorama bei Nacht. Vier farbige Schnellziele und eine eigene Leiste für Musik und GPS ergänzen die interaktive Karte.",
       "screenshots": [
         {
           "path": "/projects/serpentivo/screenshots/paesse-20261221.webp",
