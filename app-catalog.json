@@ -1,109 +1,222 @@
 {
   "schema": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "apps": [
     {
       "id": "serpentivo",
       "name": "Serpentivo",
       "build": 175,
-      "status": "Einreichung in Vorbereitung",
-      "news": "Vor der Zielführung zeigt die neue Startansicht ein Alpenpanorama bei Nacht. Vier farbige Schnellziele und eine eigene Leiste für Musik und GPS ergänzen die interaktive Karte.",
+      "status": "Build 175 in TestFlight getestet · öffentliche Freigabe offen",
+      "news": "Die neue Startansicht verbindet Alpenpanorama, interaktive Karte, Schnellziele und Musik-/GPS-Leiste. Der TestFlight-Test wurde bestätigt.",
       "screenshots": [
         {
           "path": "/projects/serpentivo/screenshots/paesse-20261221.webp",
-          "label": "Pässe · Originalaufnahme 21.12.2026"
+          "label": "Pässe · Originalaufnahme 21.12.2026",
+          "device": "App",
+          "kind": "original",
+          "label_en": "Passes · Original capture 21.12.2026"
         },
         {
           "path": "/projects/serpentivo/screenshots/planer-20261221.webp",
-          "label": "Planer · Originalaufnahme 21.12.2026"
+          "label": "Planer · Originalaufnahme 21.12.2026",
+          "device": "App",
+          "kind": "original",
+          "label_en": "Planner · Original capture 21.12.2026"
         },
         {
           "path": "/projects/serpentivo/media/carplay-build174.webp",
-          "label": "CarPlay · Layoutvorschau Build 174"
+          "label": "CarPlay · Layoutvorschau Build 174",
+          "device": "CarPlay",
+          "kind": "preview",
+          "label_en": "CarPlay · Layout preview Build 174"
+        },
+        {
+          "path": "/projects/serpentivo/screenshots/station-20261221.webp",
+          "label": "Stationsdetails · Originalaufnahme 21.12.2026",
+          "label_en": "Station details · original capture 21 Dec 2026",
+          "device": "App",
+          "kind": "original"
+        },
+        {
+          "path": "/projects/serpentivo/media/widgets-build174.webp",
+          "label": "Widgets · Layoutvorschau Build 174",
+          "label_en": "Widgets · layout preview build 174",
+          "device": "Widgets",
+          "kind": "preview"
         }
       ],
       "url": "/projects/serpentivo/index.html",
-      "privacy": "/projects/serpentivo/privacy.html"
+      "privacy": "/projects/serpentivo/privacy.html",
+      "status_en": "Build 175 tested in TestFlight · public release not confirmed",
+      "news_en": "The new home view combines an alpine panorama, interactive map, shortcuts and a music/GPS bar. TestFlight testing was confirmed.",
+      "icon": "/projects/serpentivo/app-icon.webp",
+      "category": "Straßen & Touren",
+      "category_en": "Roads & touring",
+      "description": "Entdecke Gebirgspässe, plane deine nächste Ausfahrt und behalte unterwegs die Route im Blick.",
+      "description_en": "Discover mountain passes, plan your next drive and keep your route in sight.",
+      "headline": "Der Weg ist das Erlebnis.",
+      "headline_en": "Make the road the experience.",
+      "accent": "#4f9cff",
+      "english": "/en/serpentivo.html"
     },
     {
       "id": "trackivo",
       "name": "Trackivo",
-      "build": 40,
-      "status": "Quellstand 40 · Build 33 getestet · interner TestFlight-Build 23",
-      "news": "Race Control zeigt im Quellstand 40 die letzte gespeicherte Runde, die Sessionbestzeit und vorhandene Sektorzeiten für das gewählte Layout. Das Dashboard ist auch als CarPlay-Startansicht vorgesehen. Der Gerätetest und Apples Freigabe für diese Motorsportansicht stehen aus.",
+      "build": 55,
+      "status": "Build 55 auf Gerät bestätigt · interner TestFlight-Build 23 zuletzt dokumentiert",
+      "news": "Build 55 läuft laut Gerätetest. Die öffentliche Freigabe sowie unabhängige GPS- und Fahrzeugvalidierung sind nicht bestätigt; Build 56 ist als weiterer Entwicklungsschritt angefragt.",
       "screenshots": [
         {
           "path": "/projects/trackivo/media/app-build5.webp",
-          "label": "App-Layout · Vorschau Build 5"
+          "label": "App-Layout · Vorschau Build 5",
+          "device": "Preview",
+          "kind": "preview",
+          "label_en": "App-Layout · Preview Build 5"
         },
         {
           "path": "/projects/trackivo/media/atlas-build5.webp",
-          "label": "Streckenatlas · Vorschau Build 5"
+          "label": "Streckenatlas · Vorschau Build 5",
+          "device": "Preview",
+          "kind": "preview",
+          "label_en": "Circuit atlas · Preview Build 5"
         }
       ],
       "url": "/projects/trackivo/index.html",
-      "privacy": "/projects/trackivo/privacy.html"
+      "privacy": "/projects/trackivo/privacy.html",
+      "status_en": "Build 55 confirmed running on device · internal TestFlight build 23 last documented",
+      "news_en": "Build 55 was confirmed running on device. Public release and independent GPS/vehicle validation remain unconfirmed; build 56 has been requested as a next development step.",
+      "icon": "/projects/trackivo/app-icon.webp",
+      "category": "Motorsport & Trackdays",
+      "category_en": "Motorsport & trackdays",
+      "description": "Plane Trackdays, organisiere Fahrzeuge und Setups und analysiere gespeicherte Sessions. Für die Vorbereitung und Auswertung.",
+      "description_en": "Plan trackdays, organise vehicles and setups, and analyse saved sessions. Built for preparation and review.",
+      "headline": "Dein Trackday. Dein Fokus.",
+      "headline_en": "Your trackday. Your focus.",
+      "accent": "#fb6d66",
+      "english": "/en/trackivo.html"
     },
     {
       "id": "motivo",
       "name": "Motivo",
-      "build": 25,
-      "status": "Katalog 31 dokumentiert",
-      "news": "Fotospots und Fototipps; öffentlicher Katalogstand nicht erneut bestätigt.",
+      "build": 27,
+      "status": "Quellpaket 27 dokumentiert · Build 26 getestet",
+      "news": "Build 26 wurde getestet; das Paket für Build 27 ist dokumentiert. Die neue Galerie ergänzt eine Originalaufnahme der Stadt- und Regionssuche. Öffentliche Freigabe nicht erneut bestätigt.",
       "screenshots": [
         {
           "path": "/projects/motivo/screenshots/start-20261119.webp",
-          "label": "Start · Originalaufnahme 19.11.2026"
+          "label": "Start · Originalaufnahme 19.11.2026",
+          "device": "App",
+          "kind": "original",
+          "label_en": "Home · Original capture 19.11.2026"
         },
         {
           "path": "/projects/motivo/screenshots/fotospot-20261119.webp",
-          "label": "Fotospot · Originalaufnahme 19.11.2026"
+          "label": "Fotospot · Originalaufnahme 19.11.2026",
+          "device": "App",
+          "kind": "original",
+          "label_en": "Photo spot · Original capture 19.11.2026"
+        },
+        {
+          "path": "/projects/motivo/screenshots/region-20261227.webp",
+          "label": "Stadt & Region · Originalaufnahme, Gerätetyp nicht bestätigt",
+          "label_en": "City & region · original capture, device type unconfirmed",
+          "device": "App",
+          "kind": "original"
         }
       ],
       "url": "/projects/motivo/index.html",
-      "privacy": "/projects/motivo/privacy.html"
+      "privacy": "/projects/motivo/privacy.html",
+      "status_en": "Source package 27 documented · build 26 tested",
+      "news_en": "Build 26 was tested; the build 27 package is documented. The gallery adds an original capture of city and region search. Public release has not been reconfirmed.",
+      "icon": "/projects/motivo/motivo-logo.webp",
+      "category": "Fotografie & Entdeckung",
+      "category_en": "Photography & discovery",
+      "description": "Entdecke Fotospots, lass dich inspirieren, sammle Favoriten und finde Ideen für deine nächste Fototour.",
+      "description_en": "Discover photo spots, find inspiration, save favourites and plan your next photo trip.",
+      "headline": "Besondere Orte. Dein Moment.",
+      "headline_en": "Special places. Your moment.",
+      "accent": "#47c9a0",
+      "english": "/en/motivo.html"
     },
     {
       "id": "mca",
       "name": "MCA",
       "build": 42,
-      "status": "Bei Apple eingereicht · privater Zugang",
-      "news": "Build 42 wurde auf Duo und iPad getestet und bei Apple eingereicht. Die Entscheidung über die Freigabe steht aus.",
+      "status": "Build 42 bei Apple eingereicht · privater Zugang",
+      "news": "Build 42 wurde auf Duo und iPad getestet und bei Apple eingereicht. Eine Freigabe ist noch nicht bestätigt.",
       "screenshots": [
         {
           "path": "/projects/mca/screenshots/start-20261222.webp",
-          "label": "Start · Originalaufnahme 22.12.2026 · persönliche Details verdeckt"
+          "label": "Start · Originalaufnahme 22.12.2026 · persönliche Details verdeckt",
+          "device": "App",
+          "kind": "original",
+          "label_en": "Home · Original capture 22.12.2026 · personal details masked"
         },
         {
           "path": "/projects/mca/screenshots/treffen-20261222.webp",
-          "label": "Treffen · Originalaufnahme 22.12.2026 · Adresse verdeckt"
+          "label": "Treffen · Originalaufnahme 22.12.2026 · Adresse verdeckt",
+          "device": "App",
+          "kind": "original",
+          "label_en": "Meetups · Original capture 22.12.2026 · address masked"
         },
         {
           "path": "/projects/mca/screenshots/galerie-20261222.webp",
-          "label": "Galerie · Originalaufnahme 22.12.2026 · Testtermin"
+          "label": "Galerie · Originalaufnahme 22.12.2026 · Testtermin",
+          "device": "App",
+          "kind": "original",
+          "label_en": "Gallery · Original capture 22.12.2026 · test event"
         }
       ],
       "url": "/projects/mca/index.html",
-      "privacy": "/projects/mca/privacy.html"
+      "privacy": "/projects/mca/privacy.html",
+      "status_en": "Build 42 submitted to Apple · private access",
+      "news_en": "Build 42 was tested on Duo and iPad and submitted to Apple. Approval has not been confirmed.",
+      "icon": "/projects/mca/app-icon.webp",
+      "category": "Private Auto-Community",
+      "category_en": "Private car community",
+      "description": "Treffen, Chat, Galerie und Garage für eine eingeladene Community – alles an einem Ort.",
+      "description_en": "Meetups, chat, gallery and garage for an invited community – all in one place.",
+      "headline": "Eine Crew. Alle Marken.",
+      "headline_en": "One crew. All brands.",
+      "accent": "#efad72",
+      "english": "/en/mca.html"
     },
     {
       "id": "m3-touring-days",
       "name": "M3 Touring Days",
       "build": 17,
-      "status": "RC3 · privater Zugang",
-      "news": "Dokumentierter Kandidat für die Apple-Einreichung.",
+      "status": "Build 17 · RC3 · privater Zugang",
+      "news": "RC3 ist als Kandidat für die Apple-Einreichung dokumentiert. Kein neuerer bestätigter Stand.",
       "screenshots": [
         {
           "path": "/projects/m3-touring-days/screenshots/crew-chat-20261210.webp",
-          "label": "Chat · Originalaufnahme 10.12.2026"
+          "label": "Chat · Originalaufnahme 10.12.2026",
+          "device": "App",
+          "kind": "original",
+          "label_en": "Chat · Original capture 10.12.2026"
         },
         {
           "path": "/projects/m3-touring-days/screenshots/treffen-20261209.webp",
-          "label": "Treffen · Originalaufnahme 09.12.2026"
+          "label": "Treffen · Originalaufnahme 09.12.2026",
+          "device": "App",
+          "kind": "original",
+          "label_en": "Meetups · Original capture 09.12.2026"
         }
       ],
       "url": "/projects/m3-touring-days/index.html",
-      "privacy": "/projects/m3-touring-days/privacy.html"
+      "privacy": "/projects/m3-touring-days/privacy.html",
+      "status_en": "Build 17 · RC3 · private access",
+      "news_en": "RC3 is documented as a submission candidate. No newer confirmed build.",
+      "icon": "/projects/m3-touring-days/app-icon.png",
+      "category": "Private Touring-Community",
+      "category_en": "Private touring community",
+      "description": "Organisiere gemeinsame Treffen, teile Erinnerungen und bleibe mit deiner eingeladenen Touring-Community verbunden.",
+      "description_en": "Organise gatherings, share memories and stay connected with your invited touring community.",
+      "headline": "Deine Crew. Eure Geschichten.",
+      "headline_en": "Your crew. Your stories.",
+      "accent": "#a4b7ff",
+      "english": "/en/m3-touring-days.html"
     }
-  ]
+  ],
+  "edition": "5.0 Launch"
 }
