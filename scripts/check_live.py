@@ -22,6 +22,14 @@ def validate(item):
     try:
         data,ms,ctype=get(path)
         if kind=="html" and ("html" not in ctype or b"<h1" not in data.lower()): raise ValueError("missing HTML heading")
+        if path in ("/","/en/","/releases.html","/en/releases.html","/newsroom.html","/en/newsroom.html","/status.html","/en/status.html") or any(path in (f"/projects/{app}/index.html",f"/projects/{app}/",f"/en/{app}.html") for app in APPS):
+            if b'/signature-v6.js' not in data: raise ValueError("consent loader missing")
+        if path == "/signature-v6.js" and b"script.src='/nw-analytics.js'" not in data:
+            raise ValueError("statistics entry point missing")
+        if path == "/nw-analytics.js" and any(tag not in data for tag in (b"globalPrivacyControl",b"doNotTrack",b"nw-analytics-choice-v1",b"app_store_click",b"/v1/site-events",b"no-referrer")):
+            raise ValueError("statistics or consent controls incomplete")
+        if path in ("/privacy.html","/en/privacy.html") and b'id="analytics"' not in data:
+            raise ValueError("missing statistics notice")
         if kind=="image" and not ctype.startswith("image/"): raise ValueError("not image")
         if kind=="js" and "javascript" not in ctype and "text/plain" not in ctype: raise ValueError("not JavaScript")
         if kind=="css" and ctype!="text/css": raise ValueError("not CSS")
@@ -40,7 +48,7 @@ def main():
             if not re.fullmatch(r"/projects/[a-z0-9-]+/(screenshots|media)/[A-Za-z0-9_.-]+\.(webp|png|jpe?g)",p):raise ValueError("invalid screenshot path")
             items[p]="image"
     for p in ("/signature-v6.css","/signature-v61.css","/experience-v7.css"):items[p]="css"
-    for p in ("/signature-v6.js","/signature-v61.js","/experience-v7.js","/intelligence-status.js"):items[p]="js"
+    for p in ("/nw-analytics.js","/signature-v6.js","/signature-v61.js","/experience-v7.js","/intelligence-status.js"):items[p]="js"
     for p in ("/images/editorial/stelvio.jpg","/images/editorial/nuerburgring.jpg","/images/editorial/dolomites.jpg"):items[p]="image"
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
         results=list(pool.map(validate,items.items()))
