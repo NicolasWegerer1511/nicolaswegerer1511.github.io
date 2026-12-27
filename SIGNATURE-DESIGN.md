@@ -6,3 +6,8 @@ Design standard: editorial type, restrained colors, purposeful imagery, no AI-ge
 The app catalogue is the source for build, status, current news and screenshot gallery. When changing it, also update the static HTML fallbacks and verified app-specific privacy disclosures. Distinguish source, tested build, TestFlight, review and release. A new source package is not a public release. Review privacy changes against source and actual server configuration; do not infer backup retention or deletion intervals. The website update never changes server configuration or deletes backups. Keep existing legal and product URLs and image attribution. Social images live in social/ and use verified captures. Refresh them when a new appropriate original is supplied. Git history retains versioned website revisions; the separate server/NAS backup is not verified by this repository.
 
 Validation: python3 scripts/check_signature.py; node --check signature-v6.js. The read-only CI runs on changes and daily. Do not publish a candidate that fails validation. Check public deployment after pushing.
+
+
+
+## 6.1 Signature — live design
+Preserve signature-v61.css and signature-v61.js alongside the base assets. The two home pages include the selectable product showcase and a Duo presentation mode using authentic original captures; the frame is illustrative unless a verified Duo capture is available. Preserve the editorial photo section and photo credits: local images/editorial assets are authentic Wikimedia Commons photographs, not app captures; retain author, source, license and crop/scale disclosures. Check node --check signature-v61.js in addition to the base script. Keep the 6.1 edition in the catalogue and validation.
