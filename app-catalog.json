@@ -43,6 +43,13 @@
           "label_en": "Widgets · layout preview build 174",
           "device": "Widgets",
           "kind": "preview"
+        },
+        {
+          "path": "/projects/serpentivo/screenshots/carplay-map.webp",
+          "label": "CarPlay-Karte · dokumentierte Originalaufnahme, Build nicht bestätigt",
+          "label_en": "CarPlay map · documented original capture, build unconfirmed",
+          "device": "CarPlay",
+          "kind": "original"
         }
       ],
       "url": "/projects/serpentivo/index.html",
