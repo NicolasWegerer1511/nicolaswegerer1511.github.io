@@ -64,3 +64,19 @@ if errors:
     for e in errors:print("ERROR:",e,file=sys.stderr)
     sys.exit(1)
 print("OK")
+
+# Keep the consent control and collector connected when regenerating public pages.
+tracker=(ROOT/'nw-analytics.js').read_text()
+if (ROOT/'signature-v6.js').read_text().count("script.src='/nw-analytics.js'")!=1:
+    sys.exit('Missing NW statistics loader')
+for marker in ('globalPrivacyControl','doNotTrack','app_store_click','no-referrer','nw-analytics-choice-v1','/v1/site-events'):
+    if marker not in tracker:sys.exit('Missing analytics guard: '+marker)
+for name in ('privacy.html','en/privacy.html'):
+    if 'id="analytics"' not in (ROOT/name).read_text():sys.exit('Missing privacy notice: '+name)
+for route in ['/', '/en/', '/en/m3-touring-days.html', '/en/mca.html', '/en/motivo.html', '/en/newsroom.html', '/en/releases.html', '/en/serpentivo.html', '/en/status.html', '/en/trackivo.html', '/newsroom.html', '/projects/m3-touring-days/', '/projects/mca/', '/projects/motivo/', '/projects/serpentivo/', '/projects/trackivo/', '/releases.html', '/status.html']:
+    p=ROOT/(route.lstrip('/')+('index.html' if route.endswith('/') else ''))
+    if '/signature-v6.js' not in p.read_text() or json.dumps(route) not in tracker:
+        sys.exit('Missing consent integration: '+route)
+
+import subprocess
+subprocess.run(['node', str(ROOT/'scripts/test_consent.js')],check=True)
