@@ -25,7 +25,7 @@ class Document(HTMLParser):
         if tag=="img":check("alt" in a,"Image missing alt: "+str(a.get("src")))
         if tag=="meta" and a.get("property")=="og:image": self.og=a.get("content")
 catalog=json.loads((ROOT/"app-catalog.json").read_text())
-check(catalog.get("edition")=="6.1 Signature","Unexpected edition")
+check(catalog.get("edition")=="7.0 Experience","Unexpected edition")
 apps=catalog["apps"]
 check({a["id"] for a in apps}=={"serpentivo","trackivo","motivo","mca","m3-touring-days"},"Unexpected public app list")
 pages=["index.html","en/index.html","releases.html","en/releases.html","newsroom.html","en/newsroom.html","support.html","en/support.html","app-datenschutz.html","en/privacy.html"]
@@ -46,7 +46,7 @@ for name in pages:
     html=path.read_text();doc=Document();doc.feed(html)
     check(doc.h1==1,name+": expected one h1")
     check(all(v==1 for v in doc.ids.values()),name+": duplicate IDs")
-    check("signature-v6.css" in html and "signature-v6.js" in html and "signature-v61.css" in html and "signature-v61.js" in html,name+": missing signature assets")
+    check("signature-v6.css" in html and "signature-v6.js" in html and "signature-v61.css" in html and "signature-v61.js" in html and "experience-v7.css" in html and "experience-v7.js" in html,name+": missing signature assets")
     check(bool(doc.og),name+": missing social preview")
     for ref in doc.refs+[doc.og or ""]:
         u=urlsplit(ref)

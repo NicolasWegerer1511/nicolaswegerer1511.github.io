@@ -11,3 +11,6 @@ Validation: python3 scripts/check_signature.py; node --check signature-v6.js. Th
 
 ## 6.1 Signature — live design
 Preserve signature-v61.css and signature-v61.js alongside the base assets. The two home pages include the selectable product showcase and a Duo presentation mode using authentic original captures; the frame is illustrative unless a verified Duo capture is available. Preserve the editorial photo section and photo credits: local images/editorial assets are authentic Wikimedia Commons photographs, not app captures; retain author, source, license and crop/scale disclosures. Check node --check signature-v61.js in addition to the base script. Keep the 6.1 edition in the catalogue and validation.
+
+## 7.0 Experience Edition
+Preserve the 6.1 foundations, editorial photography and product switching. Maintain experience-v7.css/js, accessible keyboard-operable gallery with original and preview labels, product navigation, related app links and per-app world colors. Keep dynamic catalogue as the source for gallery data, and maintain verified device metadata, captions, and static fallbacks. Update structured data when app descriptions change; never imply an unconfirmed public release. Preserve all legal text unless source evidence warrants updates. Do not invent video or device captures. Validate the new JS with node --check experience-v7.js.
