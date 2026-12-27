@@ -14,3 +14,6 @@ Preserve signature-v61.css and signature-v61.js alongside the base assets. The t
 
 ## 7.0 Experience Edition
 Preserve the 6.1 foundations, editorial photography and product switching. Maintain experience-v7.css/js, accessible keyboard-operable gallery with original and preview labels, product navigation, related app links and per-app world colors. Keep dynamic catalogue as the source for gallery data, and maintain verified device metadata, captions, and static fallbacks. Update structured data when app descriptions change; never imply an unconfirmed public release. Preserve all legal text unless source evidence warrants updates. Do not invent video or device captures. Validate the new JS with node --check experience-v7.js.
+
+## 7.1 Intelligence Edition
+Preserve Experience 7.0 design and public app URLs. The scheduled public health workflow checks pages, catalogue, screenshots and assets; status pages show browser reachability, not internal server uptime. Keep analytics disabled until the separate authenticated monitor, collector, opt-in and actual privacy notice are verified. No personal data collection, internal backup details, metrics, or credentials in this public repository. Do not equate aggregate pageviews with unique visitors. On changes run all JS syntax checks and the public health check after publication.

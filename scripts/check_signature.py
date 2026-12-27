@@ -25,7 +25,7 @@ class Document(HTMLParser):
         if tag=="img":check("alt" in a,"Image missing alt: "+str(a.get("src")))
         if tag=="meta" and a.get("property")=="og:image": self.og=a.get("content")
 catalog=json.loads((ROOT/"app-catalog.json").read_text())
-check(catalog.get("edition")=="7.0 Experience","Unexpected edition")
+check(catalog.get("edition")=="7.1 Intelligence","Unexpected edition")
 apps=catalog["apps"]
 check({a["id"] for a in apps}=={"serpentivo","trackivo","motivo","mca","m3-touring-days"},"Unexpected public app list")
 pages=["index.html","en/index.html","releases.html","en/releases.html","newsroom.html","en/newsroom.html","support.html","en/support.html","app-datenschutz.html","en/privacy.html"]
