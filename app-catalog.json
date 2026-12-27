@@ -70,9 +70,16 @@
       "id": "trackivo",
       "name": "Trackivo",
       "build": 56,
-      "status": "Quellstand 56 · Build 55 auf Gerät getestet · interner TestFlight-Build 23",
-      "news": "Race Replay vergleicht im Stand zwei Runden derselben GPS-Beta-Session ab dem jeweiligen Rundenstart. Tempodifferenzen erscheinen nur bei zeitlich passenden Messwerten. Gerätetest für Build 56 und unabhängige Streckenvalidierung stehen aus.",
+      "status": "Build 56 auf Gerät bestätigt · TestFlight zuletzt dokumentiert: Build 23",
+      "news": "Race Replay vergleicht im Stand zwei Runden derselben GPS-Beta-Session ab dem jeweiligen Rundenstart. Tempodifferenzen erscheinen nur bei zeitlich passenden Messwerten. Build 56 läuft laut Nutzerrückmeldung; eine unabhängige Streckenvalidierung steht weiterhin aus.",
       "screenshots": [
+        {
+          "path": "/projects/trackivo/screenshots/carplay-20261226.webp",
+          "label": "Race Control · Originalaufnahme im CarPlay-Simulator, Build 50 · 26.12.2026",
+          "label_en": "Race Control · original CarPlay simulator capture, build 50 · 26 Dec 2026",
+          "device": "CarPlay",
+          "kind": "original"
+        },
         {
           "path": "/projects/trackivo/media/app-build5.webp",
           "label": "App-Layout · Vorschau Build 5",
@@ -90,8 +97,8 @@
       ],
       "url": "/projects/trackivo/index.html",
       "privacy": "/projects/trackivo/privacy.html",
-      "status_en": "Source build 56 · build 55 tested on device · internal TestFlight build 23",
-      "news_en": "While parked, Race Replay compares two laps from the same GPS beta session, aligned by time since each lap started. Speed differences appear only for closely timed samples. Device testing for build 56 and independent track validation are pending.",
+      "status_en": "Build 56 confirmed on device · last documented TestFlight build: 23",
+      "news_en": "While parked, Race Replay compares two laps from the same GPS beta session, aligned by time since each lap started. Speed differences appear only for closely timed samples. Build 56 is reported running on device; independent track validation remains pending.",
       "icon": "/projects/trackivo/app-icon.webp",
       "category": "Motorsport & Trackdays",
       "category_en": "Motorsport & trackdays",
@@ -196,18 +203,18 @@
       "news": "RC3 ist als Kandidat für die Apple-Einreichung dokumentiert. Kein neuerer bestätigter Stand.",
       "screenshots": [
         {
-          "path": "/projects/m3-touring-days/screenshots/crew-chat-20261210.webp",
-          "label": "Chat · Originalaufnahme 10.12.2026",
+          "path": "/projects/m3-touring-days/screenshots/treffen-20261209.webp",
+          "label": "Treffen · Originalaufnahme 09.12.2026 · Adresse verdeckt",
           "device": "App",
           "kind": "original",
-          "label_en": "Chat · Original capture 10.12.2026"
+          "label_en": "Meetups · Original capture 09.12.2026 · address masked"
         },
         {
-          "path": "/projects/m3-touring-days/screenshots/treffen-20261209.webp",
-          "label": "Treffen · Originalaufnahme 09.12.2026",
+          "path": "/projects/m3-touring-days/screenshots/crew-chat-20261210.webp",
+          "label": "Chat · Originalaufnahme 10.12.2026 · private Inhalte verdeckt",
           "device": "App",
           "kind": "original",
-          "label_en": "Meetups · Original capture 09.12.2026"
+          "label_en": "Chat · Original capture 10.12.2026 · private content masked"
         }
       ],
       "url": "/projects/m3-touring-days/index.html",
@@ -225,5 +232,5 @@
       "english": "/en/m3-touring-days.html"
     }
   ],
-  "edition": "5.0 Launch"
+  "edition": "6.0 Signature"
 }
