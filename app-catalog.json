@@ -69,9 +69,9 @@
     {
       "id": "trackivo",
       "name": "Trackivo",
-      "build": 55,
-      "status": "Build 55 auf Gerät bestätigt · interner TestFlight-Build 23 zuletzt dokumentiert",
-      "news": "Build 55 läuft laut Gerätetest. Die öffentliche Freigabe sowie unabhängige GPS- und Fahrzeugvalidierung sind nicht bestätigt; Build 56 ist als weiterer Entwicklungsschritt angefragt.",
+      "build": 56,
+      "status": "Quellstand 56 · Build 55 auf Gerät getestet · interner TestFlight-Build 23",
+      "news": "Race Replay vergleicht im Stand zwei Runden derselben GPS-Beta-Session ab dem jeweiligen Rundenstart. Tempodifferenzen erscheinen nur bei zeitlich passenden Messwerten. Gerätetest für Build 56 und unabhängige Streckenvalidierung stehen aus.",
       "screenshots": [
         {
           "path": "/projects/trackivo/media/app-build5.webp",
@@ -90,8 +90,8 @@
       ],
       "url": "/projects/trackivo/index.html",
       "privacy": "/projects/trackivo/privacy.html",
-      "status_en": "Build 55 confirmed running on device · internal TestFlight build 23 last documented",
-      "news_en": "Build 55 was confirmed running on device. Public release and independent GPS/vehicle validation remain unconfirmed; build 56 has been requested as a next development step.",
+      "status_en": "Source build 56 · build 55 tested on device · internal TestFlight build 23",
+      "news_en": "While parked, Race Replay compares two laps from the same GPS beta session, aligned by time since each lap started. Speed differences appear only for closely timed samples. Device testing for build 56 and independent track validation are pending.",
       "icon": "/projects/trackivo/app-icon.webp",
       "category": "Motorsport & Trackdays",
       "category_en": "Motorsport & trackdays",
@@ -105,9 +105,9 @@
     {
       "id": "motivo",
       "name": "Motivo",
-      "build": 27,
-      "status": "Quellpaket 27 dokumentiert · Build 26 getestet",
-      "news": "Build 26 wurde getestet; das Paket für Build 27 ist dokumentiert. Die neue Galerie ergänzt eine Originalaufnahme der Stadt- und Regionssuche. Öffentliche Freigabe nicht erneut bestätigt.",
+      "build": 28,
+      "status": "Quellstand 28 · Build 27 getestet · öffentliche Freigabe offen",
+      "news": "Fotopunkte im Kartenausschnitt lassen sich als Liste ansehen. Ein Tipp auf einen Marker öffnet die Fotovorschau. Bei erteilter Standortfreigabe zeigen die Spotdetails die Luftlinie an. Der Gerätetest für Build 28 steht aus.",
       "screenshots": [
         {
           "path": "/projects/motivo/screenshots/start-20261119.webp",
@@ -133,8 +133,8 @@
       ],
       "url": "/projects/motivo/index.html",
       "privacy": "/projects/motivo/privacy.html",
-      "status_en": "Source package 27 documented · build 26 tested",
-      "news_en": "Build 26 was tested; the build 27 package is documented. The gallery adds an original capture of city and region search. Public release has not been reconfirmed.",
+      "status_en": "Source build 28 · build 27 tested · public release unconfirmed",
+      "news_en": "Browse photo spots in the visible map area as a list, or tap a marker to preview its photo. With location access enabled, spot details show the straight-line distance. Device testing for build 28 is pending.",
       "icon": "/projects/motivo/motivo-logo.webp",
       "category": "Fotografie & Entdeckung",
       "category_en": "Photography & discovery",
