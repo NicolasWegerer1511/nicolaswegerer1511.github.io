@@ -1,0 +1,36 @@
+name: NW Visuals guarded rollback
+on:
+  workflow_run:
+    workflows: ["NW Visuals website check"]
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: nw-studio-rollback
+  cancel-in-progress: false
+jobs:
+  revert-failed-sync:
+    if: github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.event == 'push' && github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 2
+      - name: Revert only a failed Studio sync commit still at main HEAD
+        env:
+          FAILED_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          set -euo pipefail
+          [[ "$FAILED_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "$FAILED_SHA" || { echo "A newer commit exists; no rollback."; exit 0; }
+          test "$(git rev-parse HEAD)" = "$FAILED_SHA" || { echo "Checkout differs; no rollback."; exit 0; }
+          git log -1 --format=%s | grep -Fq '[studio-sync]' || { echo "Not an opted-in catalogue sync; no rollback."; exit 0; }
+          test "$(git rev-list --parents -n1 HEAD | wc -w)" -eq 2 || { echo "Not a single-parent commit; no rollback."; exit 0; }
+          git config user.name "NW Visuals release guard"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git revert --no-edit "$FAILED_SHA"
+          # No force: concurrent newer updates cannot be overwritten.
+          git push origin HEAD:main

@@ -11,7 +11,7 @@ def get(path, cap=2_000_000):
     if not path.startswith("/") or path.startswith("//") or "?" in path or "#" in path:
         raise ValueError("invalid path")
     started=time.monotonic()
-    with urlopen(Request(BASE+path,headers={"User-Agent":"NWVisuals-HealthCheck/7.1","Cache-Control":"no-cache"}),timeout=15,context=ssl.create_default_context()) as r:
+    with urlopen(Request(BASE+path,headers={"User-Agent":"NWVisuals-HealthCheck/7.2","Cache-Control":"no-cache"}),timeout=15,context=ssl.create_default_context()) as r:
         if urlparse(r.geturl()).hostname not in ALLOWED or urlparse(r.geturl()).scheme!="https":
             raise ValueError("unexpected redirect")
         data=r.read(cap+1)
@@ -43,6 +43,9 @@ def main():
     items={p:"html" for p in ("/","/en/","/releases.html","/en/releases.html","/newsroom.html","/en/newsroom.html","/app-datenschutz.html","/en/privacy.html","/privacy.html","/imprint.html","/data-deletion.html","/support.html","/en/support.html","/status.html","/en/status.html")}
     for a in c["apps"]:
         for p in ("url","english","privacy"): items[a[p]]="html"
+        items[a["icon"]]="image"
+        for path in ("support.html","data-deletion.html"):
+            items[f"/projects/{a['id']}/{path}"]="html"
         for shot in a["screenshots"]:
             p=shot["path"]
             if not re.fullmatch(r"/projects/[a-z0-9-]+/(screenshots|media)/[A-Za-z0-9_.-]+\.(webp|png|jpe?g)",p):raise ValueError("invalid screenshot path")

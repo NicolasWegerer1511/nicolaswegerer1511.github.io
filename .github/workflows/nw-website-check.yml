@@ -14,6 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/check_signature.py
+      - run: python3 scripts/check_studio.py
       - run: node --check signature-v6.js
       - run: node --check signature-v61.js && node --check experience-v7.js && node --check intelligence-status.js
       - run: python3 -m py_compile scripts/check_live.py

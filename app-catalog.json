@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "apps": [
     {
       "id": "serpentivo",
@@ -14,42 +14,56 @@
           "label": "Pässe · Originalaufnahme 21.12.2026",
           "device": "App",
           "kind": "original",
-          "label_en": "Passes · Original capture 21.12.2026"
+          "label_en": "Passes · Original capture 21.12.2026",
+          "width": 960,
+          "height": 1412
         },
         {
           "path": "/projects/serpentivo/screenshots/planer-20261221.webp",
           "label": "Planer · Originalaufnahme 21.12.2026",
           "device": "App",
           "kind": "original",
-          "label_en": "Planner · Original capture 21.12.2026"
+          "label_en": "Planner · Original capture 21.12.2026",
+          "width": 960,
+          "height": 1412
         },
         {
           "path": "/projects/serpentivo/media/carplay-build174.webp",
           "label": "CarPlay · Layoutvorschau Build 174",
           "device": "CarPlay",
           "kind": "preview",
-          "label_en": "CarPlay · Layout preview Build 174"
+          "label_en": "CarPlay · Layout preview Build 174",
+          "documented_build": 174,
+          "width": 1400,
+          "height": 906
         },
         {
           "path": "/projects/serpentivo/screenshots/station-20261221.webp",
           "label": "Stationsdetails · Originalaufnahme 21.12.2026",
           "label_en": "Station details · original capture 21 Dec 2026",
           "device": "App",
-          "kind": "original"
+          "kind": "original",
+          "width": 960,
+          "height": 1412
         },
         {
           "path": "/projects/serpentivo/media/widgets-build174.webp",
           "label": "Widgets · Layoutvorschau Build 174",
           "label_en": "Widgets · layout preview build 174",
           "device": "Widgets",
-          "kind": "preview"
+          "kind": "preview",
+          "documented_build": 174,
+          "width": 1400,
+          "height": 1333
         },
         {
           "path": "/projects/serpentivo/screenshots/carplay-map.webp",
           "label": "CarPlay-Karte · dokumentierte Originalaufnahme, Build nicht bestätigt",
           "label_en": "CarPlay map · documented original capture, build unconfirmed",
           "device": "CarPlay",
-          "kind": "original"
+          "kind": "original",
+          "width": 740,
+          "height": 443
         }
       ],
       "url": "/projects/serpentivo/index.html",
@@ -69,36 +83,45 @@
     {
       "id": "trackivo",
       "name": "Trackivo",
-      "build": 62,
-      "status": "Quellstand 62 · Build 61 getestet · letzter belegter interner TestFlight-Build 23",
-      "news": "Die Stint-Nachbesprechung in Build 61 vergleicht Runden und Sektoren. Quellstand 62 ergänzt den Vergleich zweier gespeicherter GPS-Stints desselben Fahrzeugs auf demselben Layout. Vorbereitete Setups ordnest du selbst zu. Der Gerätetest für Build 62 steht aus.",
+      "build": 77,
+      "status": "Quellstand 77 · Build 76 getestet · öffentliche Freigabe offen",
+      "news": "Build 77 bereitet die interne Testrunde mit einem geführten Kurztest, Archivschutz, Widget- und CarPlay-Stabilitätskorrekturen vor. GPS-Rennzeitnahme und Apple-CarPlay-Freigabe bleiben offen.",
       "screenshots": [
         {
           "path": "/projects/trackivo/screenshots/carplay-20261226.webp",
           "label": "Race Control · Originalaufnahme im CarPlay-Simulator, Build 50 · 26.12.2026",
           "label_en": "Race Control · original CarPlay simulator capture, build 50 · 26 Dec 2026",
           "device": "CarPlay",
-          "kind": "original"
+          "kind": "original",
+          "documented_build": 50,
+          "width": 686,
+          "height": 414
         },
         {
           "path": "/projects/trackivo/media/app-build5.webp",
           "label": "App-Layout · Vorschau Build 5",
           "device": "Preview",
           "kind": "preview",
-          "label_en": "App-Layout · Preview Build 5"
+          "label_en": "App-Layout · Preview Build 5",
+          "documented_build": 5,
+          "width": 1400,
+          "height": 1119
         },
         {
           "path": "/projects/trackivo/media/atlas-build5.webp",
           "label": "Streckenatlas · Vorschau Build 5",
           "device": "Preview",
           "kind": "preview",
-          "label_en": "Circuit atlas · Preview Build 5"
+          "label_en": "Circuit atlas · Preview Build 5",
+          "documented_build": 5,
+          "width": 1400,
+          "height": 999
         }
       ],
       "url": "/projects/trackivo/index.html",
       "privacy": "/projects/trackivo/privacy.html",
-      "status_en": "Source build 62 · build 61 tested · last documented internal TestFlight build 23",
-      "news_en": "Build 61 adds a post-stint debrief of laps and sectors. Source build 62 compares two saved GPS stints from the same vehicle on the same layout. You assign the setup snapshots yourself. Device testing for build 62 is pending.",
+      "status_en": "Source build 77 · build 76 tested · public release not confirmed",
+      "news_en": "Build 77 prepares internal testing with a guided quick check, archive protection and widget and CarPlay stability fixes. GPS race timing and Apple CarPlay approval remain pending.",
       "icon": "/projects/trackivo/app-icon.webp",
       "category": "Motorsport & Trackdays",
       "category_en": "Motorsport & trackdays",
@@ -112,41 +135,47 @@
     {
       "id": "motivo",
       "name": "Motivo",
-      "build": 32,
-      "status": "Quellstand 32 · Gerätetest und öffentliche Freigabe offen",
-      "news": "Der Kamera-Assistent schlägt Blende, ISO und Verschlusszeit für Motiv und Licht vor. Wer ein Foto auswählt, kann dessen Aufnahmedaten auf dem Gerät lesen und mit einer kleinen Vorschau im Fototagebuch speichern.",
+      "build": 43,
+      "status": "Build 43 laut Gerätetest funktionsfähig · öffentliche Freigabe offen",
+      "news": "Travel & Explorer: mehrtägige Fotoreisen, dynamische Länderübersicht, Fotospots entlang einer berechneten Route, Explorer-Widget und Umkreissuche auf der eigenständigen Apple Watch. Offline-Pakete enthalten keine Fahrtroute.",
       "screenshots": [
         {
           "path": "/projects/motivo/screenshots/start-20261119.webp",
           "label": "Start · Originalaufnahme 19.11.2026",
           "device": "App",
           "kind": "original",
-          "label_en": "Home · Original capture 19.11.2026"
+          "label_en": "Home · Original capture 19.11.2026",
+          "width": 960,
+          "height": 1424
         },
         {
           "path": "/projects/motivo/screenshots/fotospot-20261119.webp",
           "label": "Fotospot · Originalaufnahme 19.11.2026",
           "device": "App",
           "kind": "original",
-          "label_en": "Photo spot · Original capture 19.11.2026"
+          "label_en": "Photo spot · Original capture 19.11.2026",
+          "width": 960,
+          "height": 1424
         },
         {
           "path": "/projects/motivo/screenshots/region-20261227.webp",
           "label": "Stadt & Region · Originalaufnahme, Gerätetyp nicht bestätigt",
           "label_en": "City & region · original capture, device type unconfirmed",
           "device": "App",
-          "kind": "original"
+          "kind": "original",
+          "width": 850,
+          "height": 1250
         }
       ],
       "url": "/projects/motivo/index.html",
       "privacy": "/projects/motivo/privacy.html",
-      "status_en": "Source build 32 · device test and public release unconfirmed",
-      "news_en": "The camera assistant suggests aperture, ISO and shutter speed for the subject and lighting. Select a photo to read its camera settings on your device and save them with a small preview in your journal.",
+      "status_en": "Build 43 reported working in device testing · public release not confirmed",
+      "news_en": "Travel & Explorer: multi-day photo journeys, dynamic country coverage, spots along a calculated route, Explorer widget and nearby search on the independent Apple Watch. Offline packages do not contain driving routes.",
       "icon": "/projects/motivo/motivo-logo.webp",
       "category": "Fotografie & Entdeckung",
       "category_en": "Photography & discovery",
-      "description": "Plane Fototouren und Kameraeinstellungen am Spot. Halte Besuche, Bildvorschauen und Aufnahmedaten im lokalen Fototagebuch fest.",
-      "description_en": "Plan photo tours and camera settings for each spot. Keep visits, photo previews and camera settings in your on-device journal.",
+      "description": "Plane Fotoreisen, entdecke Fotospots und bereite Kameraeinstellungen und Lichtzeiten vor. Mit lokalem Fototagebuch und eigenständiger Apple Watch.",
+      "description_en": "Plan photo journeys, discover photo spots and prepare camera settings and light times. With an on-device photo journal and independent Apple Watch.",
       "headline": "Besondere Orte. Dein Moment.",
       "headline_en": "Special places. Your moment.",
       "accent": "#47c9a0",
@@ -164,21 +193,27 @@
           "label": "Start · Originalaufnahme 22.12.2026 · persönliche Details verdeckt",
           "device": "App",
           "kind": "original",
-          "label_en": "Home · Original capture 22.12.2026 · personal details masked"
+          "label_en": "Home · Original capture 22.12.2026 · personal details masked",
+          "width": 1200,
+          "height": 844
         },
         {
           "path": "/projects/mca/screenshots/treffen-20261222.webp",
           "label": "Treffen · Originalaufnahme 22.12.2026 · Adresse verdeckt",
           "device": "App",
           "kind": "original",
-          "label_en": "Meetups · Original capture 22.12.2026 · address masked"
+          "label_en": "Meetups · Original capture 22.12.2026 · address masked",
+          "width": 1200,
+          "height": 844
         },
         {
           "path": "/projects/mca/screenshots/galerie-20261222.webp",
           "label": "Galerie · Originalaufnahme 22.12.2026 · Testtermin",
           "device": "App",
           "kind": "original",
-          "label_en": "Gallery · Original capture 22.12.2026 · test event"
+          "label_en": "Gallery · Original capture 22.12.2026 · test event",
+          "width": 1200,
+          "height": 844
         }
       ],
       "url": "/projects/mca/index.html",
@@ -207,14 +242,18 @@
           "label": "Treffen · Originalaufnahme 09.12.2026 · Adresse verdeckt",
           "device": "App",
           "kind": "original",
-          "label_en": "Meetups · Original capture 09.12.2026 · address masked"
+          "label_en": "Meetups · Original capture 09.12.2026 · address masked",
+          "width": 900,
+          "height": 1335
         },
         {
           "path": "/projects/m3-touring-days/screenshots/crew-chat-20261210.webp",
           "label": "Chat · Originalaufnahme 10.12.2026 · private Inhalte verdeckt",
           "device": "App",
           "kind": "original",
-          "label_en": "Chat · Original capture 10.12.2026 · private content masked"
+          "label_en": "Chat · Original capture 10.12.2026 · private content masked",
+          "width": 900,
+          "height": 1959
         }
       ],
       "url": "/projects/m3-touring-days/index.html",
@@ -232,5 +271,5 @@
       "english": "/en/m3-touring-days.html"
     }
   ],
-  "edition": "7.1 Intelligence"
+  "edition": "7.2 Studio Connect"
 }
