@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "apps": [
     {
       "id": "serpentivo",
@@ -135,9 +135,9 @@
     {
       "id": "motivo",
       "name": "Motivo",
-      "build": 44,
-      "status": "Quellstand 44 · Build 43 auf dem Gerät getestet · öffentliche Freigabe offen",
-      "news": "Wie ist das Licht bei der geplanten Ankunft? Motivo vergleicht Wetterprognosen für die Stopps einer Fotoreise. Am Spot zeigt das Shooting-Dashboard das nächste Lichtfenster und bei frischer Prognose eine Einschätzung der Aufnahmebedingungen.",
+      "build": 46,
+      "status": "Quellstand 46 (CompileFix2) · Build 46 laut Nutzerrückmeldung lauffähig · öffentliche Freigabe offen",
+      "news": "Wähle eine Unterkunft oder einen Fotospot als Ausgangspunkt. Motivo schlägt für leere Reisetage passende Stopps vor und kann Licht und Wetter bei der Planung berücksichtigen. Bereits geplante Tage bleiben erhalten.",
       "screenshots": [
         {
           "path": "/projects/motivo/screenshots/start-20261119.webp",
@@ -169,13 +169,13 @@
       ],
       "url": "/projects/motivo/index.html",
       "privacy": "/projects/motivo/privacy.html",
-      "status_en": "Source build 44 · build 43 tested on device · public release unconfirmed",
-      "news_en": "What will the light be like when you arrive? Motivo compares forecasts for the stops on a photo trip. At the spot, the shooting dashboard shows the next light window and rates conditions when a fresh forecast is available.",
+      "status_en": "Source build 46 (CompileFix2) · build 46 reported working · public release unconfirmed",
+      "news_en": "Choose accommodation or a photo spot as your base. Motivo suggests stops for empty days and can take light and weather into account. Days you have already planned keep their stops.",
       "icon": "/projects/motivo/motivo-logo.webp",
       "category": "Fotografie & Entdeckung",
       "category_en": "Photography & discovery",
-      "description": "Plane Fotoreisen über mehrere Stopps und vergleiche Licht und Wetter zur Ankunft. Das Shooting-Dashboard begleitet dich am Fotospot.",
-      "description_en": "Plan multi-stop photo trips and compare light and weather at arrival. Use the shooting dashboard when you reach a photo spot.",
+      "description": "Plane mehrtägige Fotoreisen von deiner Unterkunft aus. Vergleiche Licht und Wetter an den Fotospots und packe deine Ausrüstung für die Route.",
+      "description_en": "Plan multi-day photo trips from your accommodation. Compare light and weather at each photo spot and prepare a kit list for the route.",
       "headline": "Besondere Orte. Dein Moment.",
       "headline_en": "Special places. Your moment.",
       "accent": "#47c9a0",
