@@ -5,9 +5,9 @@
     {
       "id": "serpentivo",
       "name": "Serpentivo",
-      "build": 175,
-      "status": "Build 175 in TestFlight getestet · öffentliche Freigabe offen",
-      "news": "Die neue Startansicht verbindet Alpenpanorama, interaktive Karte, Schnellziele und Musik-/GPS-Leiste. Der TestFlight-Test wurde bestätigt.",
+      "build": 176,
+      "status": "Build 176 installiert · letzter bestätigter TestFlight-Test mit Build 175 · öffentliche Freigabe offen",
+      "news": "Quellstand 176 ergänzt eine optionale Preisanzeige für bis zu drei vorausliegende Tankstellen entlang der Route. Sie berücksichtigt die gewählte Kraftstoffart und passende Preisdaten. Die Prüfung im Fahrzeug steht aus.",
       "screenshots": [
         {
           "path": "/projects/serpentivo/screenshots/paesse-20261221.webp",
@@ -68,8 +68,8 @@
       ],
       "url": "/projects/serpentivo/index.html",
       "privacy": "/projects/serpentivo/privacy.html",
-      "status_en": "Build 175 tested in TestFlight · public release not confirmed",
-      "news_en": "The new home view combines an alpine panorama, interactive map, shortcuts and a music/GPS bar. TestFlight testing was confirmed.",
+      "status_en": "Build 176 installed · last confirmed TestFlight test on build 175 · public release unconfirmed",
+      "news_en": "Source build 176 adds an optional price display for up to three fuel stations ahead on the route. Prices depend on the selected fuel type and matching station data. In-car testing is pending.",
       "icon": "/projects/serpentivo/app-icon.webp",
       "category": "Straßen & Touren",
       "category_en": "Roads & touring",
@@ -135,9 +135,9 @@
     {
       "id": "motivo",
       "name": "Motivo",
-      "build": 49,
-      "status": "Quellstand 49 · Build 47 laut Nutzerrückmeldung lauffähig · öffentliche Freigabe offen",
-      "news": "Im Quellstand 49 unterscheidet der Tourplaner zwischen gespeicherten und aktuell verfügbaren Stopps. In „Entdecken“ lässt sich zwischen Liste und Fotokarten wechseln. Die Umkreissuche und das Widget verwenden denselben gewählten Radius.",
+      "build": 50,
+      "status": "Quellstand 50 · Build 47 laut Nutzerrückmeldung lauffähig · öffentliche Freigabe offen",
+      "news": "Quellstand 50 trennt auf der Startseite den Ort von der Motivbeschreibung. Der Aufnahme-Assistent zeigt beim Shooting die nächste Einstellung und den Fortschritt. Karte, Suche und Filter geben den Spotfotos mehr Platz.",
       "screenshots": [
         {
           "path": "/projects/motivo/screenshots/start-20261119.webp",
@@ -169,8 +169,8 @@
       ],
       "url": "/projects/motivo/index.html",
       "privacy": "/projects/motivo/privacy.html",
-      "status_en": "Source build 49 · build 47 reported working · public release unconfirmed",
-      "news_en": "In source build 49, the tour planner distinguishes saved stops from those currently available. Explore offers a list and a photo card view. The nearby search and its widget use the same selected radius.",
+      "status_en": "Source build 50 · build 47 reported working · public release unconfirmed",
+      "news_en": "Source build 50 separates the location from the subject description on the home screen. During a shoot, the assistant shows the next setup and progress. The updated map and search views give spot photos more room.",
       "icon": "/projects/motivo/motivo-logo.webp",
       "category": "Fotografie & Entdeckung",
       "category_en": "Photography & discovery",
