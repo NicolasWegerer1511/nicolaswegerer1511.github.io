@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "apps": [
     {
       "id": "serpentivo",
@@ -135,9 +135,9 @@
     {
       "id": "motivo",
       "name": "Motivo",
-      "build": 48,
-      "status": "Quellstand 48 · Build 47 laut Nutzerrückmeldung lauffähig · öffentliche Freigabe offen",
-      "news": "Plane für jedes Bild Perspektive, Uhrzeit und Kameraeinstellungen. Der Aufnahme-Assistent zeigt Raster und Ausrichtung im Livebild. Im Fototagebuch kannst du die geplanten Werte mit den Aufnahmedaten deines Fotos vergleichen.",
+      "build": 49,
+      "status": "Quellstand 49 · Build 47 laut Nutzerrückmeldung lauffähig · öffentliche Freigabe offen",
+      "news": "Im Quellstand 49 unterscheidet der Tourplaner zwischen gespeicherten und aktuell verfügbaren Stopps. In „Entdecken“ lässt sich zwischen Liste und Fotokarten wechseln. Die Umkreissuche und das Widget verwenden denselben gewählten Radius.",
       "screenshots": [
         {
           "path": "/projects/motivo/screenshots/start-20261119.webp",
@@ -169,8 +169,8 @@
       ],
       "url": "/projects/motivo/index.html",
       "privacy": "/projects/motivo/privacy.html",
-      "status_en": "Source build 48 · build 47 reported working · public release unconfirmed",
-      "news_en": "Plan the angle, time and camera settings for each shot. The shooting assistant shows a grid and alignment guides in the live view. Compare the planned settings with the settings recorded in your photo in the journal.",
+      "status_en": "Source build 49 · build 47 reported working · public release unconfirmed",
+      "news_en": "In source build 49, the tour planner distinguishes saved stops from those currently available. Explore offers a list and a photo card view. The nearby search and its widget use the same selected radius.",
       "icon": "/projects/motivo/motivo-logo.webp",
       "category": "Fotografie & Entdeckung",
       "category_en": "Photography & discovery",
